@@ -3,3 +3,5 @@
 Welcome to the LeanHRPT-Demod wiki, you may also want to see the [LeanHRPT-Decode](https://github.com/Xerbo/LeanHRPT-Decode/wiki) wiki.
 
 LeanHRPT Demod is a tool for demodulating signals from weather satellites into *Level 0* data that can then be ingested by other software such as LeanHRPT Decode. In addition to processing basebands, LeanHRPT-Demod provides full realtime support through SoapySDR, meaning that basically every SDR is supported (Airspy/RTL/UHD/bladeRF/LimeSDR/HackRF/etc).
+
+See [Install](https://github.com/Xerbo/LeanHRPT-Demod/wiki/Install) and [Usage](https://github.com/Xerbo/LeanHRPT-Demod/wiki/Usage) to get started.
